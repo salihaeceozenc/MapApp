@@ -272,7 +272,7 @@ fun KesfetScreen(
             }
         } else {
             item {
-                // Not: drawable içine hukuk_photo eklediğinde R.drawable.hukuk_photo yapabilirsin
+
                 Image(
                     painter = painterResource(id = R.drawable.gsf_photo),
                     contentDescription = "Hukuk Fakültesi",
@@ -755,7 +755,7 @@ fun CampusMap3D(
             cameraManipulator = null,
             isOpaque = false,
             onViewCreated = {
-                // 3D sahnenin Compose etiketlerinin ve butonlarının ARKASINDA kalmasını garantiler
+                // 3D sahnenin Compose etiketlerinin ve butonlarının arkasında kalmasını saglar
                 this.setZOrderMediaOverlay(false)
                 this.setZOrderOnTop(false)
             },
@@ -775,11 +775,9 @@ fun CampusMap3D(
         )
     }
 }
+
 // ==========================================
-// 3. EKRAN: PROFİL
-// ==========================================
-// ==========================================
-// 3. EKRAN: PROFİL
+// 4. EKRAN: PROFİL
 // ==========================================
 @Composable
 fun ProfilScreen(
@@ -909,7 +907,7 @@ fun ProfileListRow(icon: ImageVector, title: String, onClick: () -> Unit) {
 }
 
 // ==========================================
-// 4. EKRAN: ÇEVRİMDIŞI HARİTALAR (Sadece Hukuk Fakültesi)
+// 5. EKRAN: ÇEVRİMDIŞI HARİTALAR (Sadece Hukuk Fakültesi)
 // ==========================================
 @Composable
 fun OfflineMapsScreen(
@@ -1510,7 +1508,7 @@ fun SettingsSwitchCard(
 }
 
 // ==========================================
-// 6. EKRAN: HAKKINDA (Tam Sayfa)
+// 6. EKRAN: HAKKINDA
 // ==========================================
 @Composable
 fun HakkindaScreen(
@@ -1686,7 +1684,7 @@ fun HakkindaScreen(
 }
 
 // ==========================================
-// 7. EKRAN: KULLANIM KOŞULLARI (Kaydırılabilir Tam Sayfa)
+// 7. EKRAN: KULLANIM KOŞULLARI
 // ==========================================
 @Composable
 fun KullanimKosullariScreen(
